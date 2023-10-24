@@ -10,5 +10,5 @@
 
 <div align="left">
     <a href="https://www.youtube.com/watch?v=o7VKvm5kAG4">
-    <img src="https://img.youtube.com/watch?v=o7VKvm5kAG4">
+    <img src="https://img.youtube.com/vi/o7VKvm5kAG4/0.jpg">
 </div>
