@@ -1,4 +1,4 @@
-### [4urka](https://github.com/3405pc/lab5/wiki/Home/_edit#_-_-d)
+### [4urka](https://github.com/3405pc/lab5/wiki#_-_-d)
 
 
 
