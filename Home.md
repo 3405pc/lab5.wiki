@@ -8,3 +8,7 @@
 
 ![Pooping_Toothpaste_banner](https://github.com/3405pc/lab5/assets/148850182/2fccfae8-0d3c-43e7-b4ec-f4df12acce7a)
 
+<div align="left">
+    <a href="https://www.youtube.com/watch?v=o7VKvm5kAG4">
+    <img src="https://img.youtube.com/watch?v=o7VKvm5kAG4">
+</div>
